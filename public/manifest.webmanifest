@@ -1,0 +1,24 @@
+{
+  "name": "Final Product Godown",
+  "short_name": "SKM FPG",
+  "description": "Finished-goods pallet allocation, search, dispatch and blending.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8e9e6",
+  "theme_color": "#f8e9e6",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
