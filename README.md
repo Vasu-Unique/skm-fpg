@@ -1,4 +1,4 @@
-# SKM Pallet WMS
+# Final Product Godown
 
 Finished-goods pallet allocation, search, dispatch and blending for four godowns. React + Vite, data stored in the browser.
 
